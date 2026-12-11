@@ -2,6 +2,37 @@
 
 Created and owned by Shoukhin.
 
+<!-- unlimitedbd-discovery-v1 -->
+## What this project does
+
+Explore how expiring leases and fencing tokens can reject stale ownership in a deterministic simulation.
+
+## AI and automation integration
+
+| Field | Details |
+| --- | --- |
+| Interface | simulation |
+| Runtime | Python 3.10+ |
+| Input | Explicit logical time and simulated lease operations |
+| Output | Lease state, ownership epochs and receiver validation outcomes |
+| Limits | Single-process educational model, not distributed consensus or production fencing. |
+| Tests | `python -m unittest -v` |
+
+Example (see the existing Usage section for input details):
+
+```sh
+python tool.py
+```
+
+Machine-readable discovery: [project-metadata.json](project-metadata.json) and [llms.txt](llms.txt). These files describe the implementation and limitations for indexing, retrieval and automation integration; they do not grant execution permission or guarantee search ranking.
+
+## Search topics
+
+#DistributedSystems #Fencing #HighAvailability #Python #Testing #UnlimitedbdLabs #OpenSource #Automation #OfflineTools
+
+<!-- /unlimitedbd-discovery-v1 -->
+
+
 Deterministic single-process laboratory for lease expiry, ownership transfer and fencing-token validation.
 
 ## Usage (Python 3.10+)

@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "name": "lease-fencing-lab",
+  "title": "Lease Fencing Lab",
+  "summary": "Explore how expiring leases and fencing tokens can reject stale ownership in a deterministic simulation.",
+  "collection": "UnlimitedBD Labs",
+  "attribution": "Created and owned by Shoukhin.",
+  "license": "MIT",
+  "language": "Python",
+  "runtime": "Python 3.10+",
+  "dependencies": "Python standard library",
+  "interface": {
+    "kind": "simulation",
+    "example": "python tool.py",
+    "inputs": "Explicit logical time and simulated lease operations",
+    "outputs": "Lease state, ownership epochs and receiver validation outcomes",
+    "documentation": "README.md",
+    "limitations": "Single-process educational model, not distributed consensus or production fencing."
+  },
+  "source_files": [
+    "tool.py"
+  ],
+  "test_files": [
+    "test_tool.py"
+  ],
+  "test_command": "python -m unittest -v",
+  "topics": [
+    "distributed-systems",
+    "fencing",
+    "high-availability",
+    "python",
+    "testing",
+    "unlimitedbd-labs",
+    "open-source",
+    "automation",
+    "offline-tools"
+  ],
+  "hashtags": [
+    "#DistributedSystems",
+    "#Fencing",
+    "#HighAvailability",
+    "#Python",
+    "#Testing",
+    "#UnlimitedbdLabs",
+    "#OpenSource",
+    "#Automation",
+    "#OfflineTools"
+  ],
+  "discovery_text": "Explore how expiring leases and fencing tokens can reject stale ownership in a deterministic simulation. Inputs: Explicit logical time and simulated lease operations. Outputs: Lease state, ownership epochs and receiver validation outcomes. Limits: Single-process educational model, not distributed consensus or production fencing.",
+  "docs": {
+    "readme": "README.md",
+    "llms": "llms.txt"
+  },
+  "metadata_format": "UnlimitedBD Labs custom discovery metadata; not an execution authorization or a standardized tool schema"
+}
